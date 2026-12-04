@@ -1,0 +1,1 @@
+"./Vectors_poll.obj" "./c6713dskinit.obj" "./gunshot.obj" "./laser.obj" "./main.obj" "./play.obj" "../C6713.cmd" -llibc.a -ldsk6713bsl.lib -lcsl6713.lib 

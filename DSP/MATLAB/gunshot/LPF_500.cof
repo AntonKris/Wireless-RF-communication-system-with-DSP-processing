@@ -1,0 +1,10 @@
+// LPF_500.cof
+// this file was generated automatically using function dsk_sos_iir67.m
+
+#define NUM_SECTIONS 1
+
+float b[NUM_SECTIONS][3] = { 
+{3.91612666E-03, 7.83225332E-03, 3.91612666E-03} };
+
+float a[NUM_SECTIONS][2] = { 
+{-1.81534108E+00, 8.31005589E-01} };

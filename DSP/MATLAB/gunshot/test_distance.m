@@ -1,0 +1,12 @@
+fs = 24000;
+[data, fs] = audioread('gunshot_LPF_1000.wav');
+soundsc(data,fs);
+pause(1);
+[data, fs] = audioread('gunshot_LPF_700.wav');
+soundsc(data,fs);
+pause(1);
+[data, fs] = audioread('gunshot_LPF_400.wav');
+soundsc(data,fs);
+pause(1);
+[data, fs] = audioread('gunshot_LPF_100.wav');
+soundsc(data,fs);
